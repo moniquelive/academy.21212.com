@@ -18,11 +18,12 @@ categories:
   - Produtividade
   - Tutoriais
 ---
+
 ### Intro WordPress
 
 Uma das plataformas que costumo usar para iniciar projetos é o [WordPress](http://wordpress.org/). Quem me conhece sabe sobre minha &#8220;paixão&#8221; por PHP (#sqn). Então por que uso WordPress em projetos? Pela facilidade de se encontrar profissionais (tanto de Design como de Desenvolvimento) que já tenham mexido com ele.
 
-Só que depois de um tempo adicionando plugins, tunando seu tema, engordando seu funcitons.php seu site começa a ficar lento. Até mesmo a interface administrativa começa a ficar insuportavelmente lenta e você não faz ideia do que pode estar causando essas lerdadas.
+Só que depois de um tempo adicionando plugins, tunando seu tema, engordando seu functions.php seu site começa a ficar lento. Até mesmo a interface administrativa começa a ficar insuportavelmente lenta e você não faz ideia do que pode estar causando essas lerdadas.
 
 A proposta deste artigo é abrir esta caixa opaca e mostrar como você pode investigar os gargalos do seu site (tanto **WordPress** como qualquer aplicação PHP) tanto em desenvolvimento quanto em produção.
 
@@ -30,10 +31,10 @@ A proposta deste artigo é abrir esta caixa opaca e mostrar como você pode inve
 
 Para realizar esta investigação temos que efetuar 2 passos:
 
-  1. habilitar a instrumentação
-  2. analisar os dados coletados
+1. habilitar a instrumentação
+2. analisar os dados coletados
 
-  *  **Habilitando a instrumentação**
+- **Habilitando a instrumentação**
 
 Habilitando instrumentação do PHP
 
@@ -45,4 +46,4 @@ Para continuar lendo, faça o download do Ebook: Medindo desempenho do WordPress
   <a  href='/wp-content/uploads/2015/06/Medindo-desempenho-do-Wordpress-e-outras-aplicações-PHP.pdf'>Registre-se</a>
 </div>
 
-****abs, Cyber
+\*\*\*\*abs, Cyber
